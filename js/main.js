@@ -376,25 +376,6 @@ function setupEventListeners() {
         }
     });
 
-    // Dify 聊天窗口开关
-    const chatbotToggle = document.getElementById('chatbotToggle');
-    const chatbotWindow = document.getElementById('chatbotWindow');
-    const chatbotMinimize = document.getElementById('chatbotMinimize');
-    const chatbotBadge = document.getElementById('chatbotBadge');
-
-    chatbotToggle.addEventListener('click', () => {
-        const isVisible = chatbotWindow.style.display !== 'none';
-        chatbotWindow.style.display = isVisible ? 'none' : 'flex';
-        chatbotToggle.querySelector('.chatbot-icon').textContent = isVisible ? '💬' : '✕';
-        if (chatbotBadge) chatbotBadge.style.display = isVisible ? 'block' : 'none';
-    });
-
-    chatbotMinimize.addEventListener('click', () => {
-        chatbotWindow.style.display = 'none';
-        chatbotToggle.querySelector('.chatbot-icon').textContent = '💬';
-        if (chatbotBadge) chatbotBadge.style.display = 'block';
-    });
-
     // 初始化购物车渲染
     renderCartItems();
 }

@@ -1,0 +1,62 @@
+/* ==================== Dify 智能助手 - 样式定制 ==================== */
+
+/* 气泡按钮 */
+#dify-chatbot-bubble-button {
+    background-color: #0ea5e9 !important;
+    width: 56px !important;
+    height: 56px !important;
+    border-radius: 50% !important;
+    box-shadow: 0 4px 16px rgba(14, 165, 233, 0.35) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+    right: 24px !important;
+    bottom: 24px !important;
+}
+
+#dify-chatbot-bubble-button:hover {
+    transform: scale(1.1) !important;
+    box-shadow: 0 6px 24px rgba(14, 165, 233, 0.5) !important;
+    background-color: #0284c7 !important;
+}
+
+/* 聊天窗口 */
+#dify-chatbot-bubble-window {
+    width: 24rem !important;
+    height: 40rem !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15) !important;
+    overflow: hidden !important;
+}
+
+/* 窗口内的头部 - 覆盖为品牌色 */
+#dify-chatbot-bubble-window header,
+#dify-chatbot-bubble-window .chat-header,
+#dify-chatbot-bubble-window [class*="header"] {
+    background: linear-gradient(135deg, #0ea5e9, #06b6d4) !important;
+}
+
+/* 发送按钮 */
+#dify-chatbot-bubble-window button[type="submit"],
+#dify-chatbot-bubble-window .send-btn,
+#dify-chatbot-bubble-window [class*="send"] {
+    background-color: #0ea5e9 !important;
+}
+
+/* 用户消息气泡 */
+#dify-chatbot-bubble-window [class*="user"] [class*="bubble"],
+#dify-chatbot-bubble-window [class*="question"] {
+    background-color: #0ea5e9 !important;
+}
+
+/* 关闭按钮 */
+#dify-chatbot-bubble-window [class*="close"]:hover,
+#dify-chatbot-bubble-window [class*="header"] button:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* 输入框聚焦 */
+#dify-chatbot-bubble-window input:focus,
+#dify-chatbot-bubble-window textarea:focus {
+    border-color: #0ea5e9 !important;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15) !important;
+    outline: none !important;
+}

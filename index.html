@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>牙科优品 - 口腔耗材商城</title>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Dify 智能助手通过 iframe 嵌入 -->
+    <link rel="stylesheet" href="css/dify.css">
 </head>
 <body>
     <!-- 顶部导航 -->
@@ -125,30 +125,27 @@
     <!-- Toast提示 -->
     <div class="toast" id="toast"></div>
 
-    <!-- Dify 智能客服助手 -->
-    <div class="chatbot-container" id="chatbotContainer">
-        <button class="chatbot-toggle" id="chatbotToggle" title="智能客服助手">
-            <span class="chatbot-icon">💬</span>
-            <span class="chatbot-badge" id="chatbotBadge">AI</span>
-        </button>
-        <div class="chatbot-window" id="chatbotWindow" style="display:none;">
-            <div class="chatbot-header">
-                <div class="chatbot-header-info">
-                    <span class="chatbot-avatar">🦷</span>
-                    <div>
-                        <h4>牙科优品智能助手</h4>
-                        <span class="chatbot-status">在线 · Dify AI</span>
-                    </div>
-                </div>
-                <button class="chatbot-minimize" id="chatbotMinimize">─</button>
-            </div>
-            <iframe
-                class="chatbot-iframe"
-                src="https://udify.app/chatbot/JaIqSduK9PD9xc4O"
-                allow="microphone">
-            </iframe>
-        </div>
-    </div>
+    <!-- Dify 智能客服助手 - Embed SDK -->
+    <script>
+    window.difyChatbotConfig = {
+        token: 'JaIqSduK9PD9xc4O',
+        inputs: {
+            sourcePage: '口腔耗材商城',
+        },
+        systemVariables: {
+            user_id: 'doctor-li-2024',
+        },
+        userVariables: {
+            name: '李医生',
+            avatar_url: '',
+        },
+    }
+    </script>
+    <script
+        src="https://udify.app/embed.min.js"
+        id="JaIqSduK9PD9xc4O"
+        defer>
+    </script>
 
     <script src="js/main.js"></script>
 </body>
