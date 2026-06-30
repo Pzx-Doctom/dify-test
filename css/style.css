@@ -923,6 +923,7 @@ img { max-width: 100%; }
     flex-direction: column;
     overflow: hidden;
     animation: slideUp 0.3s ease;
+    border-top: 4px solid var(--primary);
 }
 
 .chatbot-iframe {
@@ -930,6 +931,14 @@ img { max-width: 100%; }
     width: 100%;
     border: none;
     min-height: 0;
+    display: block;
+}
+
+.chatbot-window .chatbot-header {
+    flex-shrink: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 2;
 }
 
 @keyframes slideUp {
