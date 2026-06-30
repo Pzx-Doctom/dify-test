@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牙科优品 - 口腔耗材商城</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Dify 智能助手通过 iframe 嵌入 -->
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🦷</span>
+                <h1>牙科优品</h1>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav-link active">首页</a>
+                <a href="#products" class="nav-link">全部商品</a>
+                <a href="#categories" class="nav-link">分类</a>
+                <a href="#about" class="nav-link">关于我们</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索耗材...">
+                    <button id="searchBtn">🔍</button>
+                </div>
+                <button class="cart-btn" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主横幅 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>专业口腔耗材 一站采购</h2>
+                <p>汇聚全球优质牙科材料，正品保障，快速配送，助力口腔医疗机构高效运营</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label">精选商品</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">合作品牌</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">好评率</span>
+                    </div>
+                </div>
+                <a href="#products" class="btn-primary">立即选购</a>
+            </div>
+            <div class="hero-image">
+                <div class="hero-placeholder">🦷</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分类导航 -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">产品分类</h2>
+            <div class="category-grid" id="categoryGrid">
+                <!-- JS动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 商品展示 -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="products-header">
+                <h2 class="section-title">热门商品</h2>
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="filter-tab active" data-filter="all">全部</button>
+                    <button class="filter-tab" data-filter="restoration">修复材料</button>
+                    <button class="filter-tab" data-filter="orthodontics">正畸耗材</button>
+                    <button class="filter-tab" data-filter="implant">种植耗材</button>
+                    <button class="filter-tab" data-filter="consumable">一次性耗材</button>
+                    <button class="filter-tab" data-filter="equipment">设备器械</button>
+                </div>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- JS动态生成 -->
+            </div>
+            <div class="load-more">
+                <button class="btn-outline" id="loadMoreBtn">加载更多</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 购物车侧边栏 -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="cart-close" id="cartClose">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">购物车是空的</div>
+        </div>
+        <div class="cart-footer" style="display:none;" id="cartFooter">
+            <div class="cart-total">
+                <span>合计：</span>
+                <span class="cart-total-price" id="cartTotal">¥0.00</span>
+            </div>
+            <button class="btn-primary btn-block" id="checkoutBtn">去结算</button>
+        </div>
+    </aside>
+
+    <!-- 商品详情弹窗 -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal" id="productModal">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div class="modal-content" id="modalContent">
+            <!-- JS动态生成 -->
+        </div>
+    </div>
+
+    <!-- Toast提示 -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Dify 智能客服助手 -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <button class="chatbot-toggle" id="chatbotToggle" title="智能客服助手">
+            <span class="chatbot-icon">💬</span>
+            <span class="chatbot-badge" id="chatbotBadge">AI</span>
+        </button>
+        <div class="chatbot-window" id="chatbotWindow" style="display:none;">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <span class="chatbot-avatar">🦷</span>
+                    <div>
+                        <h4>牙科优品智能助手</h4>
+                        <span class="chatbot-status">在线 · Dify AI</span>
+                    </div>
+                </div>
+                <button class="chatbot-minimize" id="chatbotMinimize">─</button>
+            </div>
+            <iframe
+                class="chatbot-iframe"
+                src="https://udify.app/chatbot/JaIqSduK9PD9xc4O"
+                allow="microphone">
+            </iframe>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
